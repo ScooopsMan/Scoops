@@ -5842,6 +5842,31 @@
     ]
   },
   {
+    "id": "discovery-c336987251bc",
+    "sourceId": "staugustine-city-calendar",
+    "sourceName": "City of St. Augustine Calendar",
+    "sourceKind": "Official city calendar",
+    "sourceTier": 1,
+    "county": "St. Johns",
+    "priority": "SECONDARY",
+    "approxMiles": 29,
+    "distanceTag": "REASONABLE DRIVE",
+    "profitPotential": "UNKNOWN",
+    "profitTags": [
+      "REASONABLE DRIVE"
+    ],
+    "title": "In observance of the Christmas Holiday, City administrative offices will be closed Wednesday, December 23 through Friday, December 25 Read On...",
+    "url": "https://www.citystaug.com/AlertCenter.aspx?AID=In-observance-of-the-Christmas-Holiday-C-99",
+    "keywordHits": [
+      "holiday"
+    ],
+    "score": 2,
+    "signal": "low",
+    "firstSeen": "2026-12-16",
+    "lastSeen": "2026-12-16",
+    "needsReview": true
+  },
+  {
     "id": "discovery-7dd834cd0ebe",
     "sourceId": "palmcoast-events",
     "sourceName": "City of Palm Coast Events",
